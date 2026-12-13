@@ -1,0 +1,6 @@
+using System.Collections.Generic;
+using UnityEngine;
+public static class PuzzleMapGenerator
+{
+ public static PuzzleDefinition Create(string id,string title,string difficulty,int seed,int month,int day,string time){var p=ScriptableObject.CreateInstance<PuzzleDefinition>();p.puzzleId=id;p.displayName=title;p.difficulty=difficulty;p.requiredMonth=month;p.requiredDay=day;p.requiredTime=time;p.nodeTolerance=difficulty=="Easy"?.03f:difficulty=="Medium"?.024f:.019f;const int count=24;p.nodes=new ConstellationNode[count];p.dials=new DialSection[12];for(int i=0;i<count;i++){float a=i/(float)count*Mathf.PI*2-Mathf.PI*.5f;float w=1+.1f*Mathf.Sin((i*5+seed)*Mathf.PI/6)+.045f*Mathf.Cos((i*7+seed)*Mathf.PI/12);p.nodes[i]=new ConstellationNode{id="S"+(i+1).ToString("00"),targetPosition=new Vector2(Mathf.Cos(a)*1.26f*w,Mathf.Sin(a)*.62f*w),ownerDial=i/2};}var es=new List<ConstellationEdge>();for(int i=0;i<count;i++)es.Add(new ConstellationEdge{id="E"+i.ToString("00"),nodeA=p.nodes[i].id,nodeB=p.nodes[(i+1)%count].id,isSocket=i%2==1});for(int i=0;i<count;i+=4)es.Add(new ConstellationEdge{id="R"+i.ToString("00"),nodeA=p.nodes[i].id,nodeB=p.nodes[(i+7)%count].id});p.edges=es.ToArray();for(int d=0;d<12;d++)p.dials[d]=new DialSection{dialId=d,solvedRotation=(d*3+seed)%8,scrambledRotation=(d*3+seed+2+d%3)%8,nodeIds=new[]{p.nodes[d*2].id,p.nodes[d*2+1].id}};return p;}
+}

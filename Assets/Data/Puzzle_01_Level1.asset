@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00c67124f9c4f8947bd1da2ef5fdf959, type: 3}
+  m_Name: Puzzle_01_Level1
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleDefinition
+  puzzleId: Puzzle_01_Level1
+  displayName: The Celestial Crown
+  difficulty: Easy
+  requiredMonth: 10
+  requiredDay: 8
+  requiredTime: 21:30
+  nodeTolerance: 0.03
+  nodes:
+  - id: S01
+    targetPosition: {x: -1.600000, y: -0.250000}
+    ownerDial: 0
+  - id: S02
+    targetPosition: {x: -1.066667, y: 0.300000}
+    ownerDial: 0
+  - id: S03
+    targetPosition: {x: -1.066667, y: 0.300000}
+    ownerDial: 1
+  - id: S04
+    targetPosition: {x: -0.533333, y: -0.250000}
+    ownerDial: 1
+  - id: S05
+    targetPosition: {x: -0.533333, y: -0.250000}
+    ownerDial: 2
+  - id: S06
+    targetPosition: {x: 0.000000, y: 0.400000}
+    ownerDial: 2
+  - id: S07
+    targetPosition: {x: 0.000000, y: 0.400000}
+    ownerDial: 3
+  - id: S08
+    targetPosition: {x: 0.533333, y: -0.250000}
+    ownerDial: 3
+  - id: S09
+    targetPosition: {x: 0.533333, y: -0.250000}
+    ownerDial: 4
+  - id: S10
+    targetPosition: {x: 1.066667, y: 0.300000}
+    ownerDial: 4
+  - id: S11
+    targetPosition: {x: 1.066667, y: 0.300000}
+    ownerDial: 5
+  - id: S12
+    targetPosition: {x: 1.600000, y: -0.250000}
+    ownerDial: 5
+  edges:
+  - id: E00
+    nodeA: S01
+    nodeB: S02
+    isSocket: 0
+  - id: J00
+    nodeA: S02
+    nodeB: S03
+    isSocket: 1
+  - id: E01
+    nodeA: S03
+    nodeB: S04
+    isSocket: 0
+  - id: J01
+    nodeA: S04
+    nodeB: S05
+    isSocket: 1
+  - id: E02
+    nodeA: S05
+    nodeB: S06
+    isSocket: 0
+  - id: J02
+    nodeA: S06
+    nodeB: S07
+    isSocket: 1
+  - id: E03
+    nodeA: S07
+    nodeB: S08
+    isSocket: 0
+  - id: J03
+    nodeA: S08
+    nodeB: S09
+    isSocket: 1
+  - id: E04
+    nodeA: S09
+    nodeB: S10
+    isSocket: 0
+  - id: J04
+    nodeA: S10
+    nodeB: S11
+    isSocket: 1
+  - id: E05
+    nodeA: S11
+    nodeB: S12
+    isSocket: 0
+  dials:
+  - dialId: 0
+    solvedRotation: 0
+    scrambledRotation: 1
+    nodeIds:
+    - S01
+    - S02
+  - dialId: 1
+    solvedRotation: 0
+    scrambledRotation: 3
+    nodeIds:
+    - S03
+    - S04
+  - dialId: 2
+    solvedRotation: 0
+    scrambledRotation: 5
+    nodeIds:
+    - S05
+    - S06
+  - dialId: 3
+    solvedRotation: 0
+    scrambledRotation: 7
+    nodeIds:
+    - S07
+    - S08
+  - dialId: 4
+    solvedRotation: 0
+    scrambledRotation: 2
+    nodeIds:
+    - S09
+    - S10
+  - dialId: 5
+    solvedRotation: 0
+    scrambledRotation: 6
+    nodeIds:
+    - S11
+    - S12

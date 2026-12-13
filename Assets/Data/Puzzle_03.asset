@@ -1,0 +1,288 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00c67124f9c4f8947bd1da2ef5fdf959, type: 3}
+  m_Name: Puzzle_03
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleDefinition
+  puzzleId: Puzzle_03
+  displayName: The Broken Meridian
+  difficulty: Hard
+  requiredMonth: 10
+  requiredDay: 8
+  requiredTime: 21:30
+  nodeTolerance: 0.019
+  nodes:
+  - id: S01
+    targetPosition: {x: -0.000000051681063, y: -0.58177894}
+    ownerDial: 0
+  - id: S02
+    targetPosition: {x: 0.31340307, y: -0.57553524}
+    ownerDial: 0
+  - id: S03
+    targetPosition: {x: 0.6815464, y: -0.58086777}
+    ownerDial: 1
+  - id: S04
+    targetPosition: {x: 0.8338421, y: -0.41030326}
+    ownerDial: 1
+  - id: S05
+    targetPosition: {x: 1.1528807, y: -0.32752535}
+    ownerDial: 2
+  - id: S06
+    targetPosition: {x: 1.1116655, y: -0.14657089}
+    ownerDial: 2
+  - id: S07
+    targetPosition: {x: 1.3777682, y: 0}
+    ownerDial: 3
+  - id: S08
+    targetPosition: {x: 1.1896824, y: 0.15685725}
+    ownerDial: 3
+  - id: S09
+    targetPosition: {x: 1.0019109, y: 0.28463587}
+    ownerDial: 4
+  - id: S10
+    targetPosition: {x: 1.002835, y: 0.4934585}
+    ownerDial: 4
+  - id: S11
+    targetPosition: {x: 0.5743374, y: 0.48949578}
+    ownerDial: 5
+  - id: S12
+    targetPosition: {x: 0.3396791, y: 0.62378865}
+    ownerDial: 5
+  - id: S13
+    targetPosition: {x: -0.000000052963994, y: 0.596221}
+    ownerDial: 6
+  - id: S14
+    targetPosition: {x: -0.33882093, y: 0.62221277}
+    ownerDial: 6
+  - id: S15
+    targetPosition: {x: -0.6414534, y: 0.5466972}
+    ownerDial: 7
+  - id: S16
+    targetPosition: {x: -0.7937492, y: 0.39057502}
+    ownerDial: 7
+  - id: S17
+    targetPosition: {x: -1.2477417, y: 0.35447472}
+    ownerDial: 8
+  - id: S18
+    targetPosition: {x: -1.1116652, y: 0.14657079}
+    ownerDial: 8
+  - id: S19
+    targetPosition: {x: -1.2682321, y: -0.000000054556246}
+    ownerDial: 9
+  - id: S20
+    targetPosition: {x: -1.2444502, y: -0.16407833}
+    ownerDial: 9
+  - id: S21
+    targetPosition: {x: -1.0713538, y: -0.30436426}
+    ownerDial: 10
+  - id: S22
+    targetPosition: {x: -0.9333916, y: -0.45928806}
+    ownerDial: 10
+  - id: S23
+    targetPosition: {x: -0.5596624, y: -0.47698864}
+    ownerDial: 11
+  - id: S24
+    targetPosition: {x: -0.36902907, y: -0.6776874}
+    ownerDial: 11
+  edges:
+  - id: E00
+    nodeA: S01
+    nodeB: S02
+    isSocket: 0
+  - id: E01
+    nodeA: S02
+    nodeB: S03
+    isSocket: 1
+  - id: E02
+    nodeA: S03
+    nodeB: S04
+    isSocket: 0
+  - id: E03
+    nodeA: S04
+    nodeB: S05
+    isSocket: 1
+  - id: E04
+    nodeA: S05
+    nodeB: S06
+    isSocket: 0
+  - id: E05
+    nodeA: S06
+    nodeB: S07
+    isSocket: 1
+  - id: E06
+    nodeA: S07
+    nodeB: S08
+    isSocket: 0
+  - id: E07
+    nodeA: S08
+    nodeB: S09
+    isSocket: 1
+  - id: E08
+    nodeA: S09
+    nodeB: S10
+    isSocket: 0
+  - id: E09
+    nodeA: S10
+    nodeB: S11
+    isSocket: 1
+  - id: E10
+    nodeA: S11
+    nodeB: S12
+    isSocket: 0
+  - id: E11
+    nodeA: S12
+    nodeB: S13
+    isSocket: 1
+  - id: E12
+    nodeA: S13
+    nodeB: S14
+    isSocket: 0
+  - id: E13
+    nodeA: S14
+    nodeB: S15
+    isSocket: 1
+  - id: E14
+    nodeA: S15
+    nodeB: S16
+    isSocket: 0
+  - id: E15
+    nodeA: S16
+    nodeB: S17
+    isSocket: 1
+  - id: E16
+    nodeA: S17
+    nodeB: S18
+    isSocket: 0
+  - id: E17
+    nodeA: S18
+    nodeB: S19
+    isSocket: 1
+  - id: E18
+    nodeA: S19
+    nodeB: S20
+    isSocket: 0
+  - id: E19
+    nodeA: S20
+    nodeB: S21
+    isSocket: 1
+  - id: E20
+    nodeA: S21
+    nodeB: S22
+    isSocket: 0
+  - id: E21
+    nodeA: S22
+    nodeB: S23
+    isSocket: 1
+  - id: E22
+    nodeA: S23
+    nodeB: S24
+    isSocket: 0
+  - id: E23
+    nodeA: S24
+    nodeB: S01
+    isSocket: 1
+  - id: R00
+    nodeA: S01
+    nodeB: S08
+    isSocket: 0
+  - id: R04
+    nodeA: S05
+    nodeB: S12
+    isSocket: 0
+  - id: R08
+    nodeA: S09
+    nodeB: S16
+    isSocket: 0
+  - id: R12
+    nodeA: S13
+    nodeB: S20
+    isSocket: 0
+  - id: R16
+    nodeA: S17
+    nodeB: S24
+    isSocket: 0
+  - id: R20
+    nodeA: S21
+    nodeB: S04
+    isSocket: 0
+  dials:
+  - dialId: 0
+    solvedRotation: 7
+    scrambledRotation: 1
+    nodeIds:
+    - S01
+    - S02
+  - dialId: 1
+    solvedRotation: 2
+    scrambledRotation: 5
+    nodeIds:
+    - S03
+    - S04
+  - dialId: 2
+    solvedRotation: 5
+    scrambledRotation: 1
+    nodeIds:
+    - S05
+    - S06
+  - dialId: 3
+    solvedRotation: 0
+    scrambledRotation: 2
+    nodeIds:
+    - S07
+    - S08
+  - dialId: 4
+    solvedRotation: 3
+    scrambledRotation: 6
+    nodeIds:
+    - S09
+    - S10
+  - dialId: 5
+    solvedRotation: 6
+    scrambledRotation: 2
+    nodeIds:
+    - S11
+    - S12
+  - dialId: 6
+    solvedRotation: 1
+    scrambledRotation: 3
+    nodeIds:
+    - S13
+    - S14
+  - dialId: 7
+    solvedRotation: 4
+    scrambledRotation: 7
+    nodeIds:
+    - S15
+    - S16
+  - dialId: 8
+    solvedRotation: 7
+    scrambledRotation: 3
+    nodeIds:
+    - S17
+    - S18
+  - dialId: 9
+    solvedRotation: 2
+    scrambledRotation: 4
+    nodeIds:
+    - S19
+    - S20
+  - dialId: 10
+    solvedRotation: 5
+    scrambledRotation: 0
+    nodeIds:
+    - S21
+    - S22
+  - dialId: 11
+    solvedRotation: 0
+    scrambledRotation: 4
+    nodeIds:
+    - S23
+    - S24
